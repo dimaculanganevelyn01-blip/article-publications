@@ -71,7 +71,7 @@ Female mode got the full-body framing right and gave the character a more define
 
 Generation Settings: 
 
-Aspect Ratio: 3:4 landscape
+Aspect Ratio: 4:3 landscape
 Resolution: XL
 Seed: Not set
 
@@ -92,7 +92,7 @@ I'd choose the Male result for this scene because it followed the prompt well an
 | **Scene** | **Recommended Mode** |
 | --------- | -------------------- |
 | Single male character | Male |
-| Singe female character | Female |
+| Single female character | Female |
 | Two-character scene | Male |
 
 ## Limitations
