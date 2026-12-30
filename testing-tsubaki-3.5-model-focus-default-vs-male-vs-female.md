@@ -36,7 +36,9 @@ What I checked for each test:
 Generation Settings: 
 
 Aspect Ratio: 3:4 portrait
+
 Resolution: XL
+
 Seed: 5187731445702957 
 
 Shared prompt:
@@ -54,7 +56,9 @@ The Default result had a slimmer, slightly shorter silhouette with some muscle d
 Generation Settings:
 
 Aspect Ratio: 3:4 portrait
+
 Resolution: XL
+
 Seed: Not set
 
 Shared prompt:
@@ -72,7 +76,9 @@ Female mode got the full-body framing right and gave the character a more define
 Generation Settings: 
 
 Aspect Ratio: 4:3 landscape
+
 Resolution: XL
+
 Seed: Not set
 
 Shared prompt:
